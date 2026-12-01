@@ -12,11 +12,6 @@ description: RA5 Knowledge arena brings together pilots, education, citizen scie
 
 Pilots in municipalities and businesses, education, citizen science and regular meeting places.
 
-<figure>
-  <img src="/img/photos/samskaping.jpg" alt="A group of people working together around a table with laptops.">
-  <figcaption>Photo: CBF / Gjærevoll Centre</figcaption>
-</figure>
-
 ## Citizen science where it matters most
 
 Volunteer observations are directed to where the models need data most. Species observations are the backbone. We develop training and guidance for municipalities and organisations that want to use citizen science in planning and monitoring.

@@ -12,11 +12,6 @@ description: RA5 Kunnskapsarenaen samlar pilotar, utdanning, folkeforsking og m�
 
 Pilotar i kommunar og bedrifter, utdanning, folkeforsking og faste møteplassar.
 
-<figure>
-  <img src="/img/photos/samskaping.jpg" alt="Ei gruppe menneske arbeider saman rundt eit bord med berbare datamaskiner.">
-  <figcaption>Foto: CBF / Gjærevollsenteret</figcaption>
-</figure>
-
 ## Folkeforsking der det tel mest
 
 Frivillige observasjonar vert styrte dit modellane treng data mest. Artsobservasjonar er ryggraden. Vi lagar opplæring og rettleiing for kommunar og organisasjonar som vil bruka folkeforsking i planlegging og overvaking.
