@@ -7,13 +7,13 @@
 <meta http-equiv="refresh" content="0; url={{ first }}/{{ 'index.html' if explicit else '' }}">
 <link rel="icon" type="image/png" href="img/logo/favicon.png">
 <script>
-  // Norskspråklege nettlesarar får nynorsk, andre får engelsk.
+  // Norskspråklege nettlesarar får norsk, andre får engelsk.
   var l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
   var target = /^(nn|nb|no)\b/i.test(l) ? 'nn' : 'en';
   location.replace(target + '/{{ "index.html" if explicit else "" }}');
 </script>
 </head>
 <body>
-<p><a href="nn/{{ 'index.html' if explicit else '' }}">Senter for naturprognosar (nynorsk)</a> · <a href="en/{{ 'index.html' if explicit else '' }}">Centre for Biodiversity Forecasting (English)</a></p>
+<p><a href="nn/{{ 'index.html' if explicit else '' }}">Senter for naturprognosar (norsk)</a> · <a href="en/{{ 'index.html' if explicit else '' }}">Centre for Biodiversity Forecasting (English)</a></p>
 </body>
 </html>

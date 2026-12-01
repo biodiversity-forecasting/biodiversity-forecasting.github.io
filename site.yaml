@@ -42,7 +42,7 @@ ui:
     tagline: Prognosar for naturen – grunnlag for betre avgjerder
     skip: Hopp til innhaldet
     menu: Meny
-    lang_name: Nynorsk
+    lang_name: Norsk
     other_lang_label: English
     home: Heim
     host: Senteret er leidd av NTNU Gjærevollsenteret
@@ -71,7 +71,7 @@ ui:
     skip: Skip to content
     menu: Menu
     lang_name: English
-    other_lang_label: Nynorsk
+    other_lang_label: Norsk
     home: Home
     host: Hosted by the NTNU Gjærevoll Centre
     funded: One of four Centres for Sustainable Land Use and Nature Management, funded by the Research Council of Norway
